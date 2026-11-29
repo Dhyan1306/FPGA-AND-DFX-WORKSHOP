@@ -49,7 +49,7 @@ Participants work in teams to develop an FPGA/DFX-based solution using the conce
 **Focus Areas**
 * FPGA design
 * DFX implementation
-* Team collaboration
+* Team collaboration.
 * Final project demonstration
 ## 🛠 Software Requirements
 * Xilinx Vivado Design Suite
